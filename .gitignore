@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Teddy's own output and generated files
+profile_*.csv
+*.csv.tmp
+/teddy.ico
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
