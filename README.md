@@ -12,4 +12,4 @@ pip install -r requirements.txt
 
 ## 📜 License
 
-Released under the [MIT License](LICENSE).
+Released under the [CC BY-NC-SA 4.0](LICENSE) license — free for personal and non-commercial use; commercial use and resale are prohibited.
