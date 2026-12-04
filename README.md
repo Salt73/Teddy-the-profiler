@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Teddy the Profiler: your kind and clever little data-quality bear" width="100%">
+  <img src="assets/banner.png" alt="Teddy the Profiler: your kind and clever data-quality bear" width="100%">
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@
 
 Every day, tables show up in your inbox. Some are tidy. Some are... *adventurous*. 🙈
 
-I'm **Teddy the Profiler**, a gentle little bear with a very good nose for data quality. Hand me a Teradata table and I'll sniff through **every column**, then bring you back one neat CSV that tells you:
+I'm **Teddy the Profiler**, a gentle bear with a very good nose for data quality. Hand me a Teradata table and I'll sniff through **every column**, then bring you back one neat CSV that tells you:
 
 - 🔍 **which values live in each column**, and how much of the column each one makes up (NULL counts as a value too, because it *is* one!)
 - 🕳️ **how many NULLs hide in your ID columns**, as a count and a percentage
@@ -70,7 +70,7 @@ No SQL. No shell. No fuss. Just a cozy window, a few clicks, and a hug of a repo
 
 ### 🧺 What you need
 
-- 🐍 **Python 3.9 or newer** from [python.org](https://www.python.org/downloads/) (tick **"Add python.exe to PATH"** in the installer). Built and tried on Python 3.12.
+- 🐍 **Python 3.10 or newer** from [python.org](https://www.python.org/downloads/) (tick **"Add python.exe to PATH"** in the installer). Built and tried on Python 3.12.
 - 🔌 **The Teradata driver**, installed once.
 - 🔑 A Teradata account that can `SELECT` from the table you want to check.
 - 🌐 Access to your Teradata server (company network or VPN, if your site needs it).
@@ -99,7 +99,7 @@ Or simply **double-click `teddy.pyw`**. No console window will pop up. ✨
 
 ### 🖱️ Give Teddy a home on your Desktop
 
-Open Teddy and click **Create desktop shortcut** (top right). You'll get a **Teddy the Profiler** icon with the little bear on it. 🧸
+Open Teddy and click **Create desktop shortcut** (top right). You'll get a **Teddy the Profiler** icon with the bear on it. 🧸
 
 - Keep `teddy.pyw` and `teddy.ico` together in the same folder, because the shortcut opens the file from there.
 - Moved or replaced the file? Click the button again to refresh the shortcut.
@@ -352,7 +352,7 @@ Got an idea? [Tell Teddy](../../issues). 💬
 
 ## 🤝 Contributing
 
-Bug reports, ideas and pull requests are all very welcome. 🐾
+Bug reports, ideas and pull requests are all very welcome.
 
 1. Fork the repo and create a branch
 2. Make your change (keeping `teddy.pyw` a single, dependency-light file is part of the charm)
@@ -360,11 +360,11 @@ Bug reports, ideas and pull requests are all very welcome. 🐾
 
 ## 📜 License
 
-[CC BY-NC-SA 4.0](LICENSE) — free for personal, academic, and non-commercial use with attribution; commercial use and resale are prohibited. 🧸
+[CC BY-NC-SA 4.0](LICENSE) — free for personal, academic, and non-commercial use with attribution; commercial use and resale are prohibited.
 
 ---
 
 <p align="center">
   <img src="assets/logo.png" alt="Teddy" width="90"><br>
-  <sub>Made with 🧸, 🍯 and a lot of ☕ by <b>Mohammed Sultan</b>. Be kind to your data, and it will be kind to you.</sub>
+  <sub>Made with a lot of ☕ by <b>Mohammed Sultan</b>. Be kind to your data, and it will be kind to you.</sub>
 </p>
