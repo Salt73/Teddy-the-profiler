@@ -23,7 +23,7 @@
 
 ## 🧸 Hi, I'm Teddy!
 
-Every day, tables show up in your inbox. Some are tidy. Some are... *adventurous*. 🙈
+Every day, tables show up in your inbox. Some are tidy. Some are... *adventurous*. 
 
 I'm **Teddy the Profiler**, a gentle bear with a very good nose for data quality. Hand me a Teradata table and I'll sniff through **every column**, then bring you back one neat CSV that tells you:
 
@@ -31,20 +31,20 @@ I'm **Teddy the Profiler**, a gentle bear with a very good nose for data quality
 - 🕳️ **how many NULLs hide in your ID columns**, as a count and a percentage
 - ➖ **whether any negative numbers snuck in**, and exactly which ones
 
-No SQL. No shell. No fuss. Just a cozy window, a few clicks, and a hug of a report. 🤗
+No SQL. No shell. No fuss. Just a cozy window, a few clicks, and a hug of a report. 
 
 ---
 
-## 🍯 What Teddy does
+## What Teddy does
 
 | | |
 |---|---|
-| 🔍 **Full profile** | Every distinct value in a column (NULL included), its count, and its percentage of the column |
-| 🕳️ **NULL + negatives check** | For the columns you pick (think `CUSTOMER_ID`): the NULL count and percentage, whether negative values exist, and which ones |
-| 🏆 **Top 30 mode** | Only the 30 most frequent values per column, plus NULL, with everything else rolled into one tidy "other" row so percentages still add up |
-| 📄 **One CSV, many answers** | A single UTF-8 CSV that opens straight in Excel, saved to your Downloads folder |
-| 🛡️ **Read-only and gentle** | Only `SELECT` queries, with `LOCKING ROW FOR ACCESS`, so Teddy never blocks anyone and never changes a thing |
-| 🖥️ **A friendly window** | Dark, cozy, resizable, with a progress bar and a colorful activity log. No command line needed |
+| **Full profile** | Every distinct value in a column (NULL included), its count, and its percentage of the column |
+| **NULL + negatives check** | For the columns you pick (think `CUSTOMER_ID`): the NULL count and percentage, whether negative values exist, and which ones |
+| **Top 30 mode** | Only the 30 most frequent values per column, plus NULL, with everything else rolled into one tidy "other" row so percentages still add up |
+| **One CSV, many answers** | A single UTF-8 CSV that opens straight in Excel, saved to your Downloads folder |
+| **Read-only and gentle** | Only `SELECT` queries, with `LOCKING ROW FOR ACCESS`, so Teddy never blocks anyone and never changes a thing |
+| **A friendly window** | Dark, cozy, resizable, with a progress bar and a colorful activity log. No command line needed |
 
 ---
 
@@ -62,7 +62,7 @@ No SQL. No shell. No fuss. Just a cozy window, a few clicks, and a hug of a repo
   <img src="assets/screenshot-results.png" alt="Teddy finished profiling a table" width="85%">
 </p>
 
-> 🧪 The screenshots use a pretend table (`demo.sales_orders`) with made-up numbers.
+>  The screenshots use a pretend table (`demo.sales_orders`) with made-up numbers.
 
 ---
 
@@ -79,7 +79,7 @@ No SQL. No shell. No fuss. Just a cozy window, a few clicks, and a hug of a repo
 
 1. Click the green **Code** button above → **Download ZIP** and extract the folder.
 2. Double-click **`Start_Teddy.bat`**.
-3. On the first run, Teddy automatically creates his own Python environment, installs the Teradata driver, and opens the cozy desktop window! 🧸✨
+3. On the first run, Teddy automatically creates his own Python environment, installs the Teradata driver, and opens the cozy desktop window!
 
 ### 💻 Option B: Three little terminal steps
 
@@ -95,11 +95,11 @@ py -m pip install -r requirements.txt
 py teddy.pyw
 ```
 
-Or simply **double-click `teddy.pyw`**. No console window will pop up. ✨
+Or simply **double-click `teddy.pyw`**. No console window will pop up. 
 
 ### 🖱️ Give Teddy a home on your Desktop
 
-Open Teddy and click **Create desktop shortcut** (top right). You'll get a **Teddy the Profiler** icon with the bear on it. 🧸
+Open Teddy and click **Create desktop shortcut** (top right). You'll get a **Teddy the Profiler** icon with the bear on it. 
 
 - Keep `teddy.pyw` and `teddy.ico` together in the same folder, because the shortcut opens the file from there.
 - Moved or replaced the file? Click the button again to refresh the shortcut.
@@ -130,14 +130,14 @@ Enter your **Server** (the same name or IP your SQL tool uses), **Username** and
 
 ### 2️⃣ Choose the table
 
-Type it as `DATABASE.TABLE` (for example `dashboard.sales_revenue`) and click **Load columns**. Pasted it with quotes, brackets or a trailing semicolon? Teddy tidies that up for you. 🧹
+Type it as `DATABASE.TABLE` (for example `dashboard.sales_revenue`) and click **Load columns**. Pasted it with quotes, brackets or a trailing semicolon? Teddy tidies that up for you. 
 
 ### 3️⃣ Choose the check for each column
 
 Every column starts as a **full profile**. For high-cardinality columns like IDs, where nearly every value is different, switch them to **NULL + negatives only**:
 
 - 👆 **Click a column** to switch it (click again to switch back)
-- ✅ **Select all** / 🧽 **Clear all** switch every column at once
+- ✅ **Select all** /  **Clear all** switch every column at once
 - ⌨️ **Type names** (comma-separated, any capitalization) and press **Apply**. Misspelled names are politely reported
 
 Then choose what to list for the full-profile columns: **all distinct values** or only the **top 30** by count (plus NULL).
@@ -146,7 +146,7 @@ Then choose what to list for the full-profile columns: **all distinct values** o
 
 Press **▶ Start profiling** and watch the progress bar. Changed your mind? **Stop** cancels cleanly and leaves no half-written file behind.
 
-When Teddy is done, use **Open CSV** or **Show in folder**. 🎉
+When Teddy is done, use **Open CSV** or **Show in folder**. 
 
 > 💡 **Teddy's golden rule:** switch ID-like columns to *NULL + negatives only*. Listing every value of a column with millions of distinct values makes for a very large file. Teddy will warn you if he smells one.
 
@@ -240,10 +240,10 @@ Pick your favorite from the **Theme** menu (top right). Teddy remembers your cho
 
 ## 🛡️ Safe, private and honest
 
-- 🔒 **Read-only.** Teddy runs `SELECT` statements only.
-- 🙈 **Credentials stay with you.** They are never written to disk, logged or put in the report. The only thing Teddy remembers is your theme, in `~/.teddy_profiler.json`.
-- 🧼 **Careful with names.** The database and table you type are validated (letters, digits, `_` and `$`), and column names from the catalog are quoted safely.
-- 🐻 **Honest about his limits** (see below).
+-  **Read-only.** Teddy runs `SELECT` statements only.
+-  **Credentials stay with you.** They are never written to disk, logged or put in the report. The only thing Teddy remembers is your theme, in `~/.teddy_profiler.json`.
+-  **Careful with names.** The database and table you type are validated (letters, digits, `_` and `$`), and column names from the catalog are quoted safely.
+-  **Honest about his limits** (see below).
 
 ### 🧩 Good to know
 
