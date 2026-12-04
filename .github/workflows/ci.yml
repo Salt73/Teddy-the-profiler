@@ -1,0 +1,33 @@
+name: Teddy Syntax & Packaging Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.9", "3.10", "3.11", "3.12"]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Verify teddy.pyw syntax
+        run: python -m py_compile teddy.pyw
+
+      - name: Verify required project files exist
+        run: |
+          test -f requirements.txt
+          test -f LICENSE
+          test -f Start_Teddy.bat
+          test -f assets/banner.png
+          test -f assets/teddy.ico

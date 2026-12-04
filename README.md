@@ -75,7 +75,13 @@ No SQL. No shell. No fuss. Just a cozy window, a few clicks, and a hug of a repo
 - 🔑 A Teradata account that can `SELECT` from the table you want to check.
 - 🌐 Access to your Teradata server (company network or VPN, if your site needs it).
 
-### 🪄 Three little steps
+### 🪄 Option A: One-Click Launch (Easiest for Windows — No Terminal Needed!)
+
+1. Click the green **Code** button above → **Download ZIP** and extract the folder.
+2. Double-click **`Start_Teddy.bat`**.
+3. On the first run, Teddy automatically creates his own Python environment, installs the Teradata driver, and opens the cozy desktop window! 🧸✨
+
+### 💻 Option B: Three little terminal steps
 
 ```bash
 # 1. Get Teddy (or click the green "Code" button > "Download ZIP")
