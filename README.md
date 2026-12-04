@@ -366,5 +366,5 @@ Bug reports, ideas and pull requests are all very welcome.
 
 <p align="center">
   <img src="assets/logo.png" alt="Teddy" width="90"><br>
-  <sub>Made with a lot of ☕ by <b>Mohammed Sultan</b>. Be kind to your data, and it will be kind to you.</sub>
+  <sub>Made with a lot of ☕ by <b>Mohammed Sultan</b>.</sub>
 </p>
