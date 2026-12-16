@@ -17,7 +17,7 @@ if %errorlevel%==0 (
     if %errorlevel%==0 (
         set "PY_CMD=python"
     ) else (
-        echo [!] Python 3.9+ was not found on this computer.
+        echo [!] Python 3.10+ was not found on this computer.
         echo.
         echo Please download Python from: https://www.python.org/downloads/
         echo Make sure to tick "Add python.exe to PATH" during installation,

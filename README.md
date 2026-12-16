@@ -1,9 +1,9 @@
-<p align="center">
+﻿<p align="center">
   <img src="assets/banner.png" alt="Teddy the Profiler: your kind and clever data-quality bear" width="100%">
 </p>
 
 <p align="center">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3.9%2B-d9a066?style=for-the-badge&logo=python&logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3.10%2B-d9a066?style=for-the-badge&logo=python&logoColor=white">
   <img alt="Teradata" src="https://img.shields.io/badge/Teradata-table%20profiler-c9775a?style=for-the-badge">
   <img alt="Windows friendly" src="https://img.shields.io/badge/Windows-friendly-7f9fb5?style=for-the-badge&logo=windows&logoColor=white">
   <img alt="License" src="https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-8fb08c?style=for-the-badge">
